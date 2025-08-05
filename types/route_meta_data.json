@@ -1,0 +1,12 @@
+{
+	"/": [],
+	"/buyer": [],
+	"/jobs": [],
+	"/jobs/[id]": [],
+	"/notifications": [],
+	"/notifications/[id]": [],
+	"/product/[id]": [],
+	"/seller": [],
+	"/tests": [],
+	"/wishlist": []
+}
